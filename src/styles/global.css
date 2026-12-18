@@ -1,0 +1,140 @@
+/* Fonts: elegant headings + clean body text */
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap");
+
+/* Colors and sizes used everywhere. Change them here to restyle the whole site */
+:root {
+  --pink: #f4b6c2;
+  --pink-dark: #e58fa3;
+  --rose: #d46a85;
+  --rose-soft: #fde8ee;
+  --cream: #fff7f2;
+  --white: #ffffff;
+  --text: #3a2c30;
+  --text-light: #7a6a6f;
+  --border: #f1dde3;
+  --radius: 14px;
+  --shadow: 0 6px 20px rgba(212, 106, 133, 0.12);
+  --shadow-hover: 0 12px 28px rgba(212, 106, 133, 0.22);
+}
+
+/* Reset: removes default browser spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "DM Sans", "Segoe UI", sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Playfair Display", serif;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+h1 { font-size: clamp(2.35rem, 5vw, 4rem); margin: 0 0 18px; }
+h2 { font-size: clamp(1.75rem, 3vw, 2.55rem); }
+h3 { font-size: 1.25rem; }
+
+#root { text-align: left; }
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Keeps page content centered with side space */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section {
+  padding: 88px 0;
+}
+
+.section-title {
+  text-align: center;
+  font-size: clamp(2rem, 3vw, 2.65rem);
+  margin-bottom: 12px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: var(--text-light);
+  margin: 0 auto 44px;
+  max-width: 620px;
+  font-size: 1rem;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 13px 30px;
+  border-radius: 10px;
+  border: 2px solid var(--rose);
+  background: var(--rose);
+  color: var(--white);
+  font-weight: 500;
+  font-size: 0.95rem;
+  letter-spacing: 0.01em;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: var(--pink-dark);
+  border-color: var(--pink-dark);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--rose);
+}
+
+.btn-outline:hover {
+  background: var(--rose);
+  color: var(--white);
+}
+
+/* Tablet and mobile */
+@media (max-width: 768px) {
+  .section {
+    padding: 58px 0;
+  }
+
+  .section-title {
+    font-size: 1.85rem;
+  }
+
+  .container { padding: 0 18px; }
+}

@@ -1,0 +1,80 @@
+/* Soft rose background to separate this section */
+.services-section {
+  background: var(--rose-soft);
+}
+
+/* 2 cards side by side on desktop */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+/* One service card */
+.service-card {
+  background: var(--white);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-hover);
+}
+
+/* Image at the top of the card */
+.service-image {
+  height: 280px;
+  overflow: hidden;
+}
+
+.service-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.service-card:hover .service-image img {
+  transform: scale(1.06);
+}
+
+/* Text area */
+.service-content {
+  padding: 28px;
+  text-align: center;
+}
+
+.service-content h3 {
+  font-size: 1.7rem;
+  color: var(--rose);
+  margin-bottom: 12px;
+}
+
+.service-content p {
+  color: var(--text-light);
+  margin-bottom: 6px;
+}
+
+.service-content .btn {
+  margin-top: 20px;
+}
+
+/* Tablet and mobile: cards stack in one column */
+@media (max-width: 768px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-image {
+    height: 220px;
+  }
+
+  .service-content h3 {
+    font-size: 1.5rem;
+  }
+}

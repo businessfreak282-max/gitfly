@@ -1,0 +1,119 @@
+.footer {
+  background: var(--rose-soft);
+  margin-top: 56px;
+  padding-top: 72px;
+  border-top: 1px solid var(--border);
+}
+
+/* 3 columns on desktop */
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.2fr;
+  gap: 56px;
+  padding-bottom: 52px;
+}
+
+.footer h3 {
+  font-size: 1.2rem;
+  margin-bottom: 18px;
+  color: var(--text);
+}
+
+/* Brand column */
+.footer-logo {
+  height: 56px;
+  width: auto;
+  margin-bottom: 16px;
+}
+
+.footer-brand p {
+  color: var(--text-light);
+  max-width: 320px;
+  font-size: 0.95rem;
+}
+
+/* Instagram and Facebook circles */
+.footer-social {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.footer-social a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--rose);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+}
+
+.footer-social a:hover {
+  background: var(--rose);
+  color: var(--white);
+  transform: translateY(-3px);
+}
+
+/* Quick links */
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: var(--text-light);
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: var(--rose);
+  padding-left: 6px;
+}
+
+/* Contact info */
+.footer-contact li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 14px;
+  color: var(--text-light);
+  font-size: 0.95rem;
+}
+
+.footer-contact svg {
+  color: var(--rose);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+/* Copyright line at the very bottom */
+.footer-bottom {
+  border-top: 1px solid var(--border);
+  text-align: center;
+  padding: 20px;
+  color: var(--text-light);
+  font-size: 0.85rem;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
